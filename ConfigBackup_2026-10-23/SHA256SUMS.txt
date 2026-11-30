@@ -1,0 +1,5 @@
+9b36e14a559bb69e05a8c51e85070b96e1a70f560deac5786fe5181fffc21cec *./Assets/Scenes/MainVR.unity
+c05316f4888d3bee2c38895c12d7b9d4f470279a57db4020219e52be8566ba3d *./Assets/Settings/Mobile_RPAsset.asset
+426487a0dc9a494f3a8c2f07d5384cd41c19ee222ec60b4873d0a2d9f9b291fa *./Assets/XR/Settings/OpenXR Package Settings.asset
+3a3f9325643d54d8929d99bdc84bce3ef0efe14ef0aa05491a6af3a930eac58c *./ProjectSettings/ProjectSettings.asset
+6814d6cc3eb850dd7d2a069a8b17ba9f7591deba8b1758a855978bd9c8627643 *./ProjectSettings/QualitySettings.asset
